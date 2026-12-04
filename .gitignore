@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+# The health history is a per-machine observation log, never shared: the bugs it catches are
+# machine-specific, and one repository's run times say nothing about another's.
+.guardset-health.jsonl
+# Your term list is the thing you are protecting. It must never be committed here.
+.private-terms
+private-terms.txt

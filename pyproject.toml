@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guardset"
+version = "0.1.0"
+description = "Pre-commit guards for the mistakes a language model makes in a repository, and a health check that proves they can still fail"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+keywords = ["pre-commit", "git-hooks", "static-analysis", "llm", "code-review", "data-governance"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []   # standard library only, and a test checks that it stays so
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+guardset = "guardset.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["guardset*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
