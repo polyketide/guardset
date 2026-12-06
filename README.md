@@ -20,6 +20,10 @@ python -m guardset --selftest-all
 python -m guardset            # run every guard over the current directory
 ```
 
+![guardset seven pre-commit guards and zero-denominator exit-code discipline](examples/guardset_overview.svg)
+
+*Generated offline by `examples/generate_figure.py` directly from `guardset`'s module self-tests.*
+
 ## Contents
 
 - [The guards](#the-guards)

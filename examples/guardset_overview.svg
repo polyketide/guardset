@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" font-family="Helvetica, Arial, sans-serif" font-size="11.5">
+<rect width="860" height="360" fill="#ffffff"/>
+<text x="22" y="26" font-size="14.5" font-weight="bold" fill="#1f2937">guardset: Self-Verifying Pre-Commit Guards (398 Offline Cases Across 10 Stdlib Modules)</text>
+<rect x="22" y="42" width="450" height="280" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="63" font-size="12" font-weight="bold" fill="#0f172a">A. Seven deterministic guards (each forced to fire in selftest)</text>
+<rect x="36" y="76" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="96" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">ck_dud</text>
+<text x="166" y="96" font-size="9.8" fill="#334155">Test suites whose checks never assert or never run</text>
+<rect x="404" y="82" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="95" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">37/37</text>
+<rect x="36" y="110" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="130" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">script_mix</text>
+<text x="166" y="130" font-size="9.8" fill="#334155">Invisible chars & confusable homoglyphs inside words</text>
+<rect x="404" y="116" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="129" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">49/49</text>
+<rect x="36" y="144" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="164" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">identifier</text>
+<text x="166" y="164" font-size="9.8" fill="#334155">Personal emails, ORCIDs, phones & ID+name in public files</text>
+<rect x="404" y="150" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="163" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">67/67</text>
+<rect x="36" y="178" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="198" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">reference_script</text>
+<text x="166" y="198" font-size="9.8" fill="#334155">Machine-local paths or broken syntax in committed scripts</text>
+<rect x="404" y="184" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="197" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">42/42</text>
+<rect x="36" y="212" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="232" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">private_terms</text>
+<text x="166" y="232" font-size="9.8" fill="#334155">Unpublished project terms staged for public commit</text>
+<rect x="404" y="218" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="231" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">33/33</text>
+<rect x="36" y="246" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="266" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">destructive</text>
+<text x="166" y="266" font-size="9.8" fill="#334155">PreToolUse shell gate blocking rm/bulk-add on protected dirs</text>
+<rect x="404" y="252" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="265" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">58/58</text>
+<rect x="36" y="280" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="46" y="300" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">health</text>
+<text x="166" y="300" font-size="9.8" fill="#334155">Meta-guard proving all discovered checkers still fail on cue</text>
+<rect x="404" y="286" width="48" height="19" rx="3" fill="#dcfce7"/>
+<text x="428" y="299" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">33/33</text>
+<rect x="488" y="42" width="350" height="280" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="502" y="63" font-size="12" font-weight="bold" fill="#0f172a">B. Zero-denominator &amp; exit-code discipline</text>
+<rect x="502" y="78" width="322" height="106" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="514" y="96" font-size="10.5" font-weight="bold" fill="#1e293b">Rule 1: Scanning 0 files is NEVER a clean bill</text>
+<text x="514" y="116" font-size="9.8" fill="#166534" font-family="Menlo, Consolas, monospace">scope -&gt; 120 files, 18 .py -&gt; clean over 18</text>
+<text x="514" y="135" font-size="9.8" fill="#475569" font-family="Menlo, Consolas, monospace">scope -&gt; 120 files,  0 .py -&gt; not applicable</text>
+<text x="514" y="154" font-size="9.8" font-weight="bold" fill="#b91c1c" font-family="Menlo, Consolas, monospace">scope -&gt;   0 files         -&gt; ERROR (exit 3)</text>
+<text x="514" y="174" font-size="9.3" fill="#64748b">Catches moved directories &amp; broken include globs.</text>
+<rect x="502" y="196" width="322" height="112" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="514" y="214" font-size="10.5" font-weight="bold" fill="#1e293b">Rule 2: Broken guard != policy finding</text>
+<rect x="514" y="224" width="52" height="17" rx="3" fill="#dcfce7"/>
+<text x="540" y="236" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534" font-family="Menlo, Consolas, monospace">exit 0</text>
+<text x="574" y="236" font-size="9.6" fill="#334155">clean (with non-zero denominator)</text>
+<rect x="514" y="244" width="52" height="17" rx="3" fill="#fef3c7"/>
+<text x="540" y="256" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e" font-family="Menlo, Consolas, monospace">exit 1</text>
+<text x="574" y="256" font-size="9.6" fill="#334155">policy findings reported</text>
+<rect x="514" y="264" width="52" height="17" rx="3" fill="#e0e7ff"/>
+<text x="540" y="276" text-anchor="middle" font-size="9" font-weight="bold" fill="#3730a3" font-family="Menlo, Consolas, monospace">exit 2</text>
+<text x="574" y="276" font-size="9.6" fill="#334155">CLI usage / unknown flag error</text>
+<rect x="514" y="284" width="52" height="17" rx="3" fill="#fee2e2"/>
+<text x="540" y="296" text-anchor="middle" font-size="9" font-weight="bold" fill="#b91c1c" font-family="Menlo, Consolas, monospace">exit 3</text>
+<text x="574" y="296" font-size="9.6" fill="#334155">guard raised or scope matched 0 files</text>
+<text x="22" y="344" font-size="10.5" fill="#6b7280">Generated offline by examples/generate_figure.py · Standard library only, verified by guardset over its own tree</text>
+</svg>
