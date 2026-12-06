@@ -10,12 +10,12 @@
 <text x="428" y="95" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">37/37</text>
 <rect x="36" y="110" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
 <text x="46" y="130" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">script_mix</text>
-<text x="166" y="130" font-size="9.8" fill="#334155">Invisible chars & confusable homoglyphs inside words</text>
+<text x="166" y="130" font-size="9.8" fill="#334155">Invisible chars &amp; confusable homoglyphs inside words</text>
 <rect x="404" y="116" width="48" height="19" rx="3" fill="#dcfce7"/>
 <text x="428" y="129" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">49/49</text>
 <rect x="36" y="144" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
 <text x="46" y="164" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">identifier</text>
-<text x="166" y="164" font-size="9.8" fill="#334155">Personal emails, ORCIDs, phones & ID+name in public files</text>
+<text x="166" y="164" font-size="9.8" fill="#334155">Personal emails, ORCIDs, phones &amp; ID+name in public files</text>
 <rect x="404" y="150" width="48" height="19" rx="3" fill="#dcfce7"/>
 <text x="428" y="163" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">67/67</text>
 <rect x="36" y="178" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>

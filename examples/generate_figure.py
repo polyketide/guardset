@@ -1,6 +1,7 @@
 """Generate examples/guardset_overview.svg offline from live guardset runs."""
 from __future__ import annotations
 
+import html
 import pathlib
 import re
 import subprocess
@@ -51,8 +52,8 @@ def build_svg() -> str:
     for name, desc in guards:
         n_c = counts.get(name, 0)
         p.append(f'<rect x="36" y="{gy}" width="422" height="31" rx="4" fill="#ffffff" stroke="#e2e8f0"/>')
-        p.append(f'<text x="46" y="{gy + 20}" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">{name}</text>')
-        p.append(f'<text x="166" y="{gy + 20}" font-size="9.8" fill="#334155">{desc}</text>')
+        p.append(f'<text x="46" y="{gy + 20}" font-size="10.5" font-weight="bold" fill="#0f766e" font-family="Menlo, Consolas, monospace">{html.escape(name)}</text>')
+        p.append(f'<text x="166" y="{gy + 20}" font-size="9.8" fill="#334155">{html.escape(desc)}</text>')
         if n_c:
             p.append(f'<rect x="404" y="{gy + 6}" width="48" height="19" rx="3" fill="#dcfce7"/>')
             p.append(f'<text x="428" y="{gy + 19}" text-anchor="middle" font-size="9" font-weight="bold" fill="#166534">{n_c}/{n_c}</text>')
