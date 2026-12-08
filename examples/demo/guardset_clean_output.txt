@@ -1,0 +1,7 @@
+ck_dud: clean over 1 test file
+script_mix: clean over 2 files
+  note: script_mix.expected_scripts is empty, so the unexpected-script check did NOT run; only invisible characters and Greek-in-Latin were checked
+identifier: clean over 2 files
+reference_script: clean over 1 script
+  note: tests/test_rates.py: exposes no --selftest  reported only: a backlog of older files must not block everyone
+  note: H3 did NOT run: --run-selftests was not given, so no script was executed and 'advertises --selftest but it fails' was not checked

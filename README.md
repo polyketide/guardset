@@ -24,6 +24,20 @@ python -m guardset            # run every guard over the current directory
 
 *Generated offline by `examples/generate_figure.py` directly from `guardset`'s module self-tests.*
 
+## Quick Demo (Input → Command → Output)
+
+| Step | Clickable sample file(s) | Format & contents |
+| :--- | :--- | :--- |
+| **Input** | [`examples/demo/sample_project/tests/test_rates.py`](examples/demo/sample_project/tests/test_rates.py) · [`protocol_note.md`](examples/demo/sample_project/docs/protocol_note.md) | Sample project tree audited across `ck_dud`, `script_mix`, `identifier`, and `reference_script` |
+| **Runner** | [`examples/demo/run_demo.sh`](examples/demo/run_demo.sh) | Reproducible CLI pre-commit audit script |
+| **Output** | [`examples/demo/guardset_clean_output.txt`](examples/demo/guardset_clean_output.txt) | Per-guard clean verdicts with explicit non-zero denominators (contrasted below with `exit 1` on a vacuous `assert True` test and Greek/Latin homoglyph) |
+
+```bash
+python3 -m guardset ck_dud script_mix identifier reference_script --repo examples/demo/sample_project
+```
+
+![guardset CLI terminal run screenshot](examples/demo/terminal_demo.png)
+
 ## Contents
 
 - [The guards](#the-guards)
